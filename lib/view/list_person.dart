@@ -19,7 +19,7 @@ class ListPerson extends StatelessWidget {
           if (controller.errorMessage.isNotEmpty) {
             return Center(
               child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
+                mainAxisAlignment: .center,
                 children: [
                   Text(controller.errorMessage.value),
                   SizedBox(height: 16),
@@ -55,7 +55,7 @@ class ListPerson extends StatelessWidget {
                 if (index == controller.listPerson.length) {
                   return Center(
                     child: Padding(
-                      padding: EdgeInsets.all(16),
+                      padding: .all(16),
                       child: CircularProgressIndicator(),
                     ),
                   );

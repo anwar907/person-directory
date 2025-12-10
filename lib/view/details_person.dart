@@ -10,7 +10,7 @@ class DetailsPerson extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final controller = Get.put(PersonController());
-    
+
     WidgetsBinding.instance.addPostFrameCallback((_) {
       controller.fetchUserDetails(personId);
     });
@@ -24,16 +24,16 @@ class DetailsPerson extends StatelessWidget {
 
         final person = controller.person.value;
         return Padding(
-          padding: const EdgeInsets.all(12),
+          padding: const .all(12),
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: .start,
             children: [
               Text(
                 person.name ?? '',
-                style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+                style: TextStyle(fontSize: 16, fontWeight: .bold),
               ),
               ListTile(
-                contentPadding: EdgeInsets.zero,
+                contentPadding: .zero,
                 title: Text(
                   'Height: ${person.height ?? ''}cm | ${person.mass ?? ''}kg | ${person.gender?.name ?? ''}',
                 ),
